@@ -1,12 +1,40 @@
+/**
+ * App.css - Custom Application Styles
+ * 
+ * This file contains custom CSS styles specific to the Player Card application.
+ * These styles complement the Bootstrap framework and provide additional
+ * customization for the application's appearance and layout.
+ * 
+ * Styling Strategy:
+ * - Root container styling for consistent layout and centering
+ * - Card component enhancements for better visual appeal
+ * - Custom spacing and padding adjustments
+ * - Responsive design considerations
+ */
+
+/* Root container styling for the entire application */
 #root {
+  /* Maximum width constraint to prevent the app from becoming too wide on large screens */
   max-width: 1280px;
+  
+  /* Center the application horizontally using auto margins */
   margin: 0 auto;
+  
+  /* Add consistent padding around the entire application */
+  /* 2rem provides comfortable spacing from the viewport edges */
   padding: 2rem;
+  
+  /* Center-align all text content within the application */
   text-align: center;
 }
 
-
+/* Card component styling enhancements */
 .card {
+  /* Add generous padding inside each card for better content spacing */
+  /* 2em provides proportional spacing that scales with the font size */
   padding: 2em;
 }
+
+/* Note: Additional card styling is handled by Bootstrap CSS framework */
+/* This includes card borders, shadows, hover effects, and responsive behavior */
 

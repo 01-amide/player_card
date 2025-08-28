@@ -1,30 +1,82 @@
 {
+  /**
+   * Package.json - Project Configuration and Dependencies
+   * 
+   * This file defines the project metadata, scripts, and dependencies for the
+   * Player Card React application. It serves as the central configuration
+   * file that npm/yarn uses to manage the project.
+   * 
+   * Project Information:
+   * - name: Unique identifier for the package
+   * - private: Prevents accidental publishing to npm registry
+   * - version: Semantic versioning for the project
+   * - type: Specifies ES modules for modern JavaScript features
+   */
   "name": "player_card",
   "private": true,
   "version": "0.0.0",
   "type": "module",
+  
+  /**
+   * Scripts - NPM commands for common development tasks
+   * 
+   * These scripts can be run using 'npm run <script-name>' and provide
+   * shortcuts for common development workflows.
+   * 
+   * Available Scripts:
+   * - dev: Starts development server with hot reload
+   * - build: Creates production-ready build
+   * - lint: Runs ESLint for code quality checks
+   * - preview: Serves production build locally for testing
+   */
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "lint": "eslint .",
-    "preview": "vite preview"
+    "dev": "vite", // Development server with Vite for fast refresh
+    "build": "vite build", // Production build optimization
+    "lint": "eslint .", // Code quality and style checking
+    "preview": "vite preview" // Preview production build locally
   },
+  
+  /**
+   * Dependencies - Production packages required to run the application
+   * 
+   * These packages are installed when running 'npm install' and are
+   * included in the final production bundle.
+   * 
+   * Core Dependencies:
+   * - bootstrap: CSS framework for responsive design and components
+   * - bootstrap-icons: Icon library for Bootstrap components
+   * - react: Core React library for building user interfaces
+   * - react-bootstrap: React components built on Bootstrap
+   * - react-dom: React rendering for web browsers
+   */
   "dependencies": {
-    "bootstrap": "^5.3.7",
-    "bootstrap-icons": "^1.13.1",
-    "react": "^19.1.1",
-    "react-bootstrap": "^2.10.10",
-    "react-dom": "^19.1.1"
+    "bootstrap": "^5.3.7", // Latest Bootstrap 5.x for modern responsive design
+    "bootstrap-icons": "^1.13.1", // Icon library with 1,600+ free icons
+    "react": "^19.1.1", // Latest React 19.x with new features and performance improvements
+    "react-bootstrap": "^2.10.10", // React components that implement Bootstrap design patterns
+    "react-dom": "^19.1.1" // React DOM rendering for web browsers
   },
+  
+  /**
+   * DevDependencies - Development-only packages for building and testing
+   * 
+   * These packages are not included in production builds and are only
+   * needed during development, testing, and build processes.
+   * 
+   * Development Tools:
+   * - eslint: JavaScript linting for code quality
+   * - vite: Fast build tool and development server
+   * - TypeScript types: Type definitions for better development experience
+   */
   "devDependencies": {
-    "@eslint/js": "^9.33.0",
-    "@types/react": "^19.1.10",
-    "@types/react-dom": "^19.1.7",
-    "@vitejs/plugin-react-swc": "^4.0.0",
-    "eslint": "^9.33.0",
-    "eslint-plugin-react-hooks": "^5.2.0",
-    "eslint-plugin-react-refresh": "^0.4.20",
-    "globals": "^16.3.0",
-    "vite": "^7.1.2"
+    "@eslint/js": "^9.33.0", // ESLint JavaScript configuration
+    "@types/react": "^19.1.10", // TypeScript definitions for React
+    "@types/react-dom": "^19.1.7", // TypeScript definitions for React DOM
+    "@vitejs/plugin-react-swc": "^4.0.0", // Vite plugin for React with SWC compiler
+    "eslint": "^9.33.0", // JavaScript linting tool for code quality
+    "eslint-plugin-react-hooks": "^5.2.0", // ESLint rules for React Hooks
+    "eslint-plugin-react-refresh": "^0.4.20", // ESLint plugin for React Refresh
+    "globals": "^16.3.0", // Global variables for ESLint configuration
+    "vite": "^7.1.2" // Modern build tool for fast development and optimized builds
   }
 }

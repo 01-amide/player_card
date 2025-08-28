@@ -1,68 +1,163 @@
+/**
+ * index.css - Global Application Styles
+ * 
+ * This file contains global CSS styles that apply to the entire application.
+ * These styles define the base appearance, typography, and layout defaults
+ * that all components inherit unless specifically overridden.
+ * 
+ * Styling Features:
+ * - CSS custom properties (variables) for consistent theming
+ * - Dark mode support with automatic color scheme detection
+ * - Typography and spacing defaults
+ * - Button and link styling
+ * - Responsive design considerations
+ * - Accessibility enhancements
+ */
+
+/* CSS Custom Properties (CSS Variables) for consistent theming */
 :root {
+  /* Typography settings using system fonts for optimal performance and native feel */
   font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  
+  /* Line height for optimal readability (1.5 is the golden ratio for text) */
   line-height: 1.5;
+  
+  /* Font weight for normal text (400 is regular weight) */
   font-weight: 400;
 
+  /* Color scheme support for both light and dark modes */
   color-scheme: light dark;
+  
+  /* Primary text color with transparency for better contrast */
   color: rgba(255, 255, 255, 0.87);
+  
+  /* Dark background color for dark mode */
   background-color: #242424;
 
+  /* Disable font synthesis to prevent browser from creating fake bold/italic */
   font-synthesis: none;
+  
+  /* Optimize text rendering for better readability */
   text-rendering: optimizeLegibility;
+  
+  /* Smooth font rendering on WebKit browsers (Chrome, Safari) */
   -webkit-font-smoothing: antialiased;
+  
+  /* Smooth font rendering on Firefox */
   -moz-osx-font-smoothing: grayscale;
 }
 
+/* Link styling for consistent appearance */
 a {
+  /* Medium font weight for links to distinguish them from regular text */
   font-weight: 500;
+  
+  /* Primary link color using CSS custom property */
   color: #646cff;
+  
+  /* Remove default underline decoration */
   text-decoration: inherit;
 }
+
+/* Hover state for links with color transition */
 a:hover {
+  /* Slightly darker color on hover for better user feedback */
   color: #535bf2;
 }
 
+/* Body element styling for overall page layout */
 body {
+  /* Remove default browser margins */
   margin: 0;
+  
+  /* Use flexbox for centering content */
   display: flex;
+  
+  /* Center content both horizontally and vertically */
   place-items: center;
+  
+  /* Minimum width to prevent layout breaking on very small screens */
   min-width: 320px;
+  
+  /* Minimum height to fill the viewport */
   min-height: 100vh;
 }
 
+/* Heading styling for consistent typography hierarchy */
 h1 {
+  /* Large font size for main headings */
   font-size: 3.2em;
+  
+  /* Tighter line height for headings */
   line-height: 1.1;
 }
 
+/* Button styling for consistent form elements */
 button {
+  /* Rounded corners for modern button appearance */
   border-radius: 8px;
+  
+  /* Transparent border that can change color on focus/hover */
   border: 1px solid transparent;
+  
+  /* Comfortable padding for easy clicking */
   padding: 0.6em 1.2em;
+  
+  /* Font size that matches the base text size */
   font-size: 1em;
+  
+  /* Medium font weight for button text */
   font-weight: 500;
+  
+  /* Inherit font family from parent for consistency */
   font-family: inherit;
+  
+  /* Dark background color for buttons */
   background-color: #1a1a1a;
+  
+  /* Pointer cursor to indicate clickable element */
   cursor: pointer;
+  
+  /* Smooth transition for border color changes */
   transition: border-color 0.25s;
 }
+
+/* Hover state for buttons */
 button:hover {
+  /* Highlight border color on hover for user feedback */
   border-color: #646cff;
 }
+
+/* Focus states for accessibility */
 button:focus,
 button:focus-visible {
+  /* Visible focus outline for keyboard navigation accessibility */
   outline: 4px auto -webkit-focus-ring-color;
 }
 
+/* Media query for light color scheme preference */
 @media (prefers-color-scheme: light) {
+  /* Override root variables for light mode */
   :root {
+    /* Dark text color for light backgrounds */
     color: #213547;
+    
+    /* White background for light mode */
     background-color: #ffffff;
   }
+  
+  /* Adjust link hover color for light mode */
   a:hover {
     color: #747bff;
   }
+  
+  /* Adjust button background for light mode */
   button {
+    /* Light gray background for buttons in light mode */
     background-color: #f9f9f9;
   }
 }
+
+/* Note: These global styles provide a solid foundation for the application */
+/* Component-specific styles can override these defaults as needed */
+/* The dark/light mode support ensures good contrast in different environments */
